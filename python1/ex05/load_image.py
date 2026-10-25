@@ -30,3 +30,11 @@ def ft_load(path: str) -> np.ndarray:
     except Exception as e:
         print(f"Error: {e}")
         return None
+
+
+def main():
+    print(ft_load("landscape.jpg"))
+
+
+if __name__ == "__main__":
+    main()

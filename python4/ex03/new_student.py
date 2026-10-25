@@ -22,3 +22,22 @@ class Student:
     def __post_init__(self):
         """Initialize login attribute after dataclass initialization."""
         self.login = self.name[:1].capitalize() + self.surname
+
+
+def main():
+    student = Student(name="Edward", surname="agle")
+    print(student)
+
+    student = Student(name="Edward", surname="agle", id="toto")
+    print(student)
+
+    def add_fruit(fruit, basket=[]):
+        basket.append(fruit)
+        return basket
+
+    print(add_fruit("apple"))
+    print(add_fruit("banana"))
+
+
+if __name__ == "__main__":
+    main()

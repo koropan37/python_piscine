@@ -25,3 +25,12 @@ def load(path: str) -> pd.DataFrame | None:
     except Exception as e:
         print(f"Error: {e}")
         return None
+
+
+def main():
+    """Docstring for main."""
+    print(load("life_expectancy_years.csv"))
+
+
+if __name__ == "__main__":
+    main()

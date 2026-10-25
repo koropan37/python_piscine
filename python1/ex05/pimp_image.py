@@ -1,5 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
+from load_image import ft_load  # main
 
 
 def validate_array(array: np.ndarray) -> None:
@@ -99,3 +100,20 @@ def ft_grey(array: np.ndarray) -> np.ndarray:
     except Exception as e:
         print(f"Error: {e}")
         return None
+
+
+def main():
+    array = ft_load("landscape.jpg")
+    plt.imshow(array)
+    plt.axis("off")
+    plt.show()
+    ft_invert(array)
+    ft_red(array)
+    ft_green(array)
+    ft_blue(array)
+    ft_grey(array)
+    print(ft_invert.__doc__)
+
+
+if __name__ == "__main__":
+    main()

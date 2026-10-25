@@ -34,3 +34,17 @@ def slice_me(family: list, start: int, end: int) -> list:
     sliceed_arr = arr[start:end]  # start ~ end-1 までの行を取り出す
     print(f"My new shape is : {sliceed_arr.shape}")
     return sliceed_arr.tolist()
+
+
+def main():
+    """Docstring for main."""
+    family = [[1.80, 78.4],
+              [2.15, 102.7],
+              [2.10, 98.5],
+              [1.88, 75.2]]
+    print(slice_me(family, 0, 2))
+    print(slice_me(family, 1, -2))
+
+
+if __name__ == "__main__":
+    main()
