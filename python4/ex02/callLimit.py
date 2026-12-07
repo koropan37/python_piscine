@@ -24,7 +24,7 @@ def callLimit(limit: int) -> Callable:  # 設定を受け取る
 
 
 def main():
-    @callLimit(3)
+    @callLimit(3)  # == f = callLimit(3)(f)
     def f():
         print("f()")
 

@@ -28,15 +28,11 @@ def main():
     student = Student(name="Edward", surname="agle")
     print(student)
 
-    student = Student(name="Edward", surname="agle", id="toto")
-    print(student)
+    s2 = Student(name="Edward", surname="agle")
+    print(s2)
 
-    def add_fruit(fruit, basket=[]):
-        basket.append(fruit)
-        return basket
-
-    print(add_fruit("apple"))
-    print(add_fruit("banana"))
+    # student = Student(name="Edward", surname="agle", id="toto")
+    # print(student)
 
 
 if __name__ == "__main__":

@@ -23,9 +23,12 @@ def calc_median(data: list) -> float | int:
 
 def calc_quartile(data: list) -> list:
     """Calculate the quartile(25% and 75%) of a list of numbers."""
-    q1 = float(data[int(len(data) * 0.25)])
-    q3 = float(data[int(len(data) * 0.75)])
-    return [q1, q3]
+    mid = len(data) // 2
+    if len(data) % 2 == 0:
+        lower, upper = data[:mid], data[mid:]
+    else:
+        lower, upper = data[:mid + 1], data[mid:]
+    return [float(calc_median(lower)), float(calc_median(upper))]
 
 
 def calc_var(data: list) -> float:
